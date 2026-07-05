@@ -55,4 +55,4 @@ No build tools or dependencies needed — it's plain HTML and CSS.
 
 ---
 
-© 2025 Elsie Chidiebere Chidume
+© 2026 Elsie Chidiebere Chidume
